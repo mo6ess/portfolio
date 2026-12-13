@@ -24,3 +24,6 @@ textarea:user-invalid {
   border-color: #b91c1c;
 }
  
+html {
+  scrollbar-gutter: stable;
+}

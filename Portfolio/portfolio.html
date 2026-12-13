@@ -5,6 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio | Moesa</title>
     <meta name="description" content="Een overzicht van de projecten van Moesa Arzukayev, student systeem- en netwerkbeheer. Kies een project en lees hoe ik te werk ging.">
+    <link rel="canonical" href="https://moesa-arzukayev.netlify.app/portfolio.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Moesa Arzukayev">
+    <meta property="og:locale" content="nl_BE">
+    <meta property="og:title" content="Portfolio | Moesa Arzukayev">
+    <meta property="og:description" content="Overzicht van de projecten van Moesa Arzukayev rond netwerken, codering en troubleshooting.">
+    <meta property="og:url" content="https://moesa-arzukayev.netlify.app/portfolio.html">
+    <meta property="og:image" content="https://moesa-arzukayev.netlify.app/assets/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Moesa Arzukayev, student systeem- en netwerkbeheer">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="assets/images/favicon-32.png" sizes="32x32" type="image/png">
     <link rel="icon" href="assets/images/icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
@@ -38,11 +50,11 @@
                 <a href="portfolio.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-blue-100 text-blue-800 dark:bg-gray-700 dark:text-blue-300 font-bold">Portfolio</a>
                 <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-grijsgroen bg-white dark:bg-gray-900 p-2 shadow group-hover:block group-focus-within:block">
                     <li><a href="project-1.html" class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">WebWiz</a></li>
-                    <li><a href="project-2.html" class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Thuisnetwerk</a></li>
-                    <li><a href="project-3.html" class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Kantoornetwerk</a></li>
-                    <li><a href="project-4.html" class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Weerpagina</a></li>
-                    <li><a href="project-5.html" class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Portfoliowebsite</a></li>
-                    <li><a href="project-6.html" class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Back-ups</a></li>
+                    <li><a href="project-2.html" class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Project 2</a></li>
+                    <li><a href="project-3.html" class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Project 3</a></li>
+                    <li><a href="project-4.html" class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Project 4</a></li>
+                    <li><a href="project-5.html" class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Project 5</a></li>
+                    <li><a href="project-6.html" class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Project 6</a></li>
                 </ul>
             </li>
             <li><a href="contact.html" class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Contact</a></li>
@@ -58,6 +70,17 @@
             <h1 class="text-3xl font-bold">Portfolio</h1>
             <p id="melding" role="status" class="mt-4 text-gray-700 dark:text-gray-300">Projecten laden…</p>
             <div id="lijst" class="mt-4 grid gap-6 sm:grid-cols-2 md:grid-cols-3"></div>
+            <noscript>
+                <p>Mijn projecten:</p>
+                <ul class="mt-2 list-disc pl-6">
+                    <li><a href="project-1.html" class="text-blue-700 underline dark:text-blue-300">WebWiz</a></li>
+                    <li><a href="project-2.html" class="text-blue-700 underline dark:text-blue-300">Thuisnetwerk</a></li>
+                    <li><a href="project-3.html" class="text-blue-700 underline dark:text-blue-300">Kantoornetwerk</a></li>
+                    <li><a href="project-4.html" class="text-blue-700 underline dark:text-blue-300">Weerpagina</a></li>
+                    <li><a href="project-5.html" class="text-blue-700 underline dark:text-blue-300">Portfoliowebsite</a></li>
+                    <li><a href="project-6.html" class="text-blue-700 underline dark:text-blue-300">Back-ups</a></li>
+                </ul>
+            </noscript>
         </main>
 
         <template id="sjabloon">
@@ -92,7 +115,7 @@
             </svg>
             Stuur me een mail
         </a>
-        <a href="https://www.linkedin.com/" class="border border-grijsgroen rounded-lg px-3 py-1 hover:bg-grijsgroen">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/moesa-arzukayev-1095b544a/" class="border border-grijsgroen rounded-lg px-3 py-1 hover:bg-grijsgroen">LinkedIn</a>
         <a href="https://www.instagram.com/mo6ess" class="border border-grijsgroen rounded-lg px-3 py-1 hover:bg-grijsgroen">Instagram</a>
     </footer>
 

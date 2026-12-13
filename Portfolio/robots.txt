@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moesa-arzukayev.netlify.app/sitemap.xml

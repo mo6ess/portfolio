@@ -1,4 +1,4 @@
-const kaart = L.map("kaart").setView([51.1647, 4.1395], 16);
+const kaart = L.map("kaart").setView([51.1647, 4.1395], 9);
 
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
