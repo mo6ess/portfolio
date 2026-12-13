@@ -1,23 +1,34 @@
+LIGHTHOUSE VOOR  |  NA   (Mobile, 3 metingen)
+
 Startpagina
-Perf  95 / 95 / 95
-Acc   100 / 100 / 100
-BP    96 / 96 / 96
-SEO   100 / 100 / 100
+Perf  95 / 95 / 95        |  96 / 95 / 93
+Acc   100 / 100 / 100     |  100 / 100 / 100
+BP    96 / 96 / 96        |  96 / 96 / 96
+SEO   100 / 100 / 100     |  100 / 100 / 100
 
 Portfolio
-Perf  82 / 94 / 94
-Acc   100 / 100 / 100
-BP    100 / 100 / 100
-SEO   100 / 100 / 100
+Perf  82 / 94 / 94        |  96 / 94 / 97
+Acc   100 / 100 / 100     |  100 / 100 / 100
+BP    100 / 100 / 100     |  100 / 100 / 100
+SEO   100 / 100 / 100     |  100 / 100 / 100
 
 Project
-Perf  94 / 95 / 95
-Acc   100 / 100 / 100
-BP    100 / 100 / 100
-SEO   100 / 100 / 100
+Perf  94 / 95 / 95        |  95 / 96 / 94
+Acc   100 / 100 / 100     |  100 / 100 / 100
+BP    100 / 100 / 100     |  100 / 100 / 100
+SEO   100 / 100 / 100     |  100 / 100 / 100
 
 Contact
-Perf  99 / 95 / 95
-Acc   100 / 100 / 100
-BP    96 / 96 / 96
-SEO   100 / 100 / 100
+Perf  99 / 95 / 95        |  95 / 95 / 95
+Acc   100 / 100 / 100     |  100 / 100 / 100
+BP    96 / 96 / 96        |  96 / 96 / 96
+SEO   100 / 100 / 100     |  100 / 100 / 100
+
+
+
+
+Mijn scores waren al hoog. Ik voegde canonical-links toe, een robots.txt en
+sitemap.xml, Open Graph voor het deelkaartje.
+
+Foute tekst in 404
+Foute link in portfolio projecten
